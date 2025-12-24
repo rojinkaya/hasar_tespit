@@ -1,9 +1,12 @@
-# Hasar Tespiti Demo (xView2) — MobileNetV2 + Fine-tune + Threshold + Gradio
+# Hasar Tespiti Demo 
+Bu projede, afet sonrası görüntüler üzerinden hasar tespiti yapmak amacıyla derin öğrenme tabanlı bir görüntü sınıflandırma sistemi geliştirilmiştir. Model, MobileNetV2 mimarisi kullanılarak eğitilmiş ve hasarlı / hasarsız sınıflarını ayırt edecek şekilde fine-tune edilmiştir.
+Girdi olarak yüklenen bir görüntü, ön işleme adımlarından (RGB dönüşümü, yeniden boyutlandırma, normalizasyon) geçirilir ve modele verilir. Model, görüntü için hasar olasılığı (probability) üretir. Bu olasılık, kullanıcı tarafından ayarlanabilen bir threshold değeri ile karşılaştırılarak nihai karar oluşturulur. Böylece yanlış alarm oranı kontrol edilebilir.
+Uygulama, Gradio tabanlı bir web arayüzü ile sunulmuştur. Kullanıcılar herhangi bir afet sonrası görüntüyü yükleyerek:
+Hasar tahmini
+Hasar olasılığı
+Kullanılan threshold değeri
+bilgilerini anlık olarak görüntüleyebilir.
 
-Zip içeriği:
-- `main.py` (train + fine-tune + threshold + arayüz)
-- `requirements.txt`
-- `README.md`
 
 ## Kaggle (Notebook içinde)
 ```bash
